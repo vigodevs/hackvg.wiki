@@ -36,7 +36,13 @@ Basaremos nuestro proyecto en las siguientes tecnologías:
 - Toni Martinez Carballo @toniousli
 - Adam Anh Doan Kim Caramés @DkcAdam
 
+### Enlace de interés:
+- Repositorio servicio: https://github.com/ouvigna/world-fit-backend
+- Repositorio mobile: https://github.com/ouvigna/world-fit-mobile
+- Aplicación mobile compilada: http://ccbsoftware.com:6543/static/app/app-debug.apk
 
+### Modo de utilización:
+- Inicialmente, la aplicación tiene problemas a la hora de registrarse sobre google fit por problemas de gestión de tareas asíncronas. Se cerrará varias veces, pero hay que ser pacientes, :). Una vez consigamos que la aplicación no se cierre, habrá que ir al menú lateral para sincronizar los datos, y ya se mostrará la gráfica existosamente en el HOME. A partir de ahí, los registros sobre los Challenges serán posibles, para ver nuestra situación con respecto a nuestros amigos.
 Listado de proyectos participantes en la I HackVG
 
 ## City Report
