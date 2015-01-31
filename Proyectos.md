@@ -39,8 +39,7 @@ Basaremos nuestro proyecto en las siguientes tecnologías:
 
 Listado de proyectos participantes en la I HackVG
 
-## Nombre projecto 
-City Report
+## City Report
 
 ### Descripción
 Aplicación para poder registrar incidencias en unas coordenadas y poder visualizarlas en un mapa
