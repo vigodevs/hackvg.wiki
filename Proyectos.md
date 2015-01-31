@@ -53,8 +53,8 @@ Extraer incidencias de datos históricos de apis públicas (accidentes, crímene
 Estadísticas de incidencia por ciudad
 
 ## URLS:
-* [http://www.initios.es/cityreport/](http://www.initios.es/cityreport/)
-* [http://cityreport.herokuapp.com/](http://cityreport.herokuapp.com/)
+* Public: [http://www.initios.es/cityreport/](http://www.initios.es/cityreport/)
+* API: [http://cityreport.herokuapp.com/](http://cityreport.herokuapp.com/)
 
 ## Herramientas
 Backend: Django + Django restframework
