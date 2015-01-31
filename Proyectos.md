@@ -95,6 +95,12 @@ Permite gestionar tus películas vistas, favoritas y pendientes.
 * Ismael Reyes @kix2902
 * Reinaldo Aguilera @reiagilera
 
+### Herramientas
+* Android: 
+-Arquitectura Model View Presenter, 
+-La arquitectura permite la insercción de módulos como bases de datos y apis rests, se implementan conten-providers para la gestión de datos internos y la visualización de las películas se consumen por una api rest 
+-Se implementan la gran mayoría de guidelines de la nueva especificación de diseño Material Design
+* Web : python / Django, Polymer.
 ## RTMap
 
 ### Descripción
