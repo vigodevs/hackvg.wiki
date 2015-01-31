@@ -11,8 +11,7 @@ Aplicación para comunicar bandas musicales y locales con posibilidad financiaci
 * Daniel Ledo Martínez @docmurphy
 
 
-## Nombre proyecto
-World Fit
+## World Fit
 
 ### Descripción
 La idea del proyecto es la creación de una red social para eventos
