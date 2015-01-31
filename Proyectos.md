@@ -87,3 +87,15 @@ Permite gestionar tus películas vistas, favoritas y pendientes.
 * Abdon @abdonrd
 * Ismael Reyes
 * Reinaldo Aguilera @reiagilera
+
+## RTMap
+
+### Descripción
+Posicionamiento sobre mapas en tiempo real.
+
+### Desarrolladores
+* Jesús Sayar Celestino @jsayar
+* Iago Lastra @iagolast
+* Eloy Coto @eloycoto
+* Antón Román @AntonRoman
+* David Ibañez @david_ibanez
