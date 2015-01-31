@@ -33,6 +33,6 @@ Basaremos nuestro proyecto en las siguientes tecnologías:
  
  
 ### Desarrolladores
-César Pérez Iglesias @ouvigna
-Toni Martinez Carballo @toniousli
-Adam Anh Doan Kim Caramés @DkcAdam
+- César Pérez Iglesias @ouvigna
+- Toni Martinez Carballo @toniousli
+- Adam Anh Doan Kim Caramés @DkcAdam
