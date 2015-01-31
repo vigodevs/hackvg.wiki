@@ -85,7 +85,7 @@ Permite gestionar tus películas vistas, favoritas y pendientes.
 ### Desarrolladores
 * Saul @_saulmm
 * Abdon @abdonrd
-* Ismael Reyes
+* Ismael Reyes @kix2902
 * Reinaldo Aguilera @reiagilera
 
 ## RTMap
