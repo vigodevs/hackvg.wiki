@@ -1,9 +1,11 @@
 Listado de proyectos participantes en la I HackVG
 
-## Nombre projecto
+## Music Link
 
 ### Descripción
-Breve descripción del proyecto. ¿QUE? ¿COMO? ¿POR QUE?
+Aplicación para comunicar bandas musicales y locales con posibilidad financiación/organización estilo kickstarter
 
 ### Desarrolladores
-* Nombre Apellidos @twitter
+* David Constenla Rodriguez @daconstenla
+* Jorge Prado Casanovas @jorgedeprado
+* Daniel Ledo Martínez @docmurphy
