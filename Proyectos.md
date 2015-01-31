@@ -62,3 +62,17 @@ Frontend: Ionic with Angular
 * Héctor Fernández @HectorFerdz
 * Carlos Goce @carlosgoce
 * Alex Hermida @alexhermida
+
+## GinAdvisor
+
+### Descripción
+Comparador de precios de ginebras (extensible a otros productos).
+
+## Herramientas
+Backend: Java
+Frontend: Angular JS
+
+### Desarrolladores
+* Sergio Regueira de la Iglesia
+* Fernando Blanco Dosil @FerBlandoDosil
+* Sergio Vilas Enríquez @svilas13
