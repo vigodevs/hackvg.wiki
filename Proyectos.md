@@ -55,7 +55,9 @@ Estadísticas de incidencia por ciudad
 ## URLS:
 * Public: [http://www.initios.es/cityreport/](http://www.initios.es/cityreport/)
 * API: [http://cityreport.herokuapp.com/](http://cityreport.herokuapp.com/)
-
+* Repos:
+ * https://github.com/initios/cityreport-backend
+ * https://github.com/initios/cityreport-frontend
 ## Herramientas
 Backend: Django + Django restframework
 Frontend: Ionic with Angular
