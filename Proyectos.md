@@ -76,3 +76,14 @@ Frontend: Angular JS
 * Sergio Regueira de la Iglesia
 * Fernando Blanco Dosil @FerBlandoDosil
 * Sergio Vilas Enríquez @svilas13
+
+## MaterialMovies
+
+### Descripción
+Permite gestionar tus películas vistas, favoritas y pendientes.
+
+### Desarrolladores
+* Saul @_saulmm
+* Abdon @abdonrd
+* Ismael Reyes
+* Reinaldo Aguilera @reiagilera
