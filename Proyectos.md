@@ -52,9 +52,14 @@ Tener un formulario para crear incidencias y poder visualizarlas en el mapa.
 Extraer incidencias de datos históricos de apis públicas (accidentes, crímenes…)	
 Estadísticas de incidencia por ciudad
 
+## URLS:
+[http://www.initios.es/cityreport/](http://www.initios.es/cityreport/)
+[http://cityreport.herokuapp.com/](http://cityreport.herokuapp.com/)
+
 ## Herramientas
 Backend: Django + Django restframework
 Frontend: Ionic with Angular
+Heroku: Deploy backend
 
 ### Desarrolladores
 
