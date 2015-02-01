@@ -108,12 +108,6 @@ Permite gestionar tus películas vistas, favoritas y pendientes.
 -Se implementan la gran mayoría de guidelines de la nueva especificación de diseño Material Design
 * Web : python / Django, Polymer.
 
-### Herramientas
-* Android: 
--Arquitectura Model View Presenter, 
--La arquitectura permite la insercción de módulos como bases de datos y apis rests, se implementan conten-providers para la gestión de datos internos y la visualización de las películas se consumen por una api rest 
--Se implementan la gran mayoría de guidelines de la nueva especificación de diseño Material Design
-* Web : python / Django, y Polymer.
 ### URLs
  * [Android](https://github.com/saulmm/HackVG)
  * [Web](https://github.com/reiaguilera/maretialseriesweb/)
